@@ -1,0 +1,11 @@
+[package]
+name = "climate-fx"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Small {} -style formatter with ANSI and time tokens"
+
+[dependencies]
+climate-loglines = { path = "../loglines" }

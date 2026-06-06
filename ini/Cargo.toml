@@ -1,0 +1,11 @@
+[package]
+name = "climate-ini"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Dependency-free INI parser with typed values and environment overrides"
+
+[dependencies]
+climate-env = { path = "../env" }

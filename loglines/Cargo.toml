@@ -1,0 +1,11 @@
+[package]
+name = "climate-loglines"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+repository.workspace = true
+description = "Simple timestamped logging helpers"
+
+[dependencies]
+climate-cfmt = { path = "../cfmt" }

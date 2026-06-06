@@ -1,0 +1,22 @@
+[workspace]
+resolver = "2"
+members = [
+    "arg",
+    "cfmt",
+    "fx",
+    "daemon",
+    "env",
+    "human",
+    "ini",
+    "paths",
+    "prompter",
+    "tab",
+    "loglines",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+authors = ["Ronny Bangsund"]
+repository = "https://github.com/grimdork/climate"
